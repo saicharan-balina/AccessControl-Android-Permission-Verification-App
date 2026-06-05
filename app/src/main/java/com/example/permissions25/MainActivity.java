@@ -26,6 +26,7 @@ public class MainActivity extends AppCompatActivity {
     // UI elements
     private TextView tvStatus;
 
+    
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
